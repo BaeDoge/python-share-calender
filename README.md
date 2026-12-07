@@ -1,5 +1,7 @@
 # Team Calendar
 
+[한국어 문서](README.ko.md) | **Documentation:** English | **Application UI:** Korean
+
 A lightweight internal web application for sharing team schedules, to-dos, work items, and related documents.
 
 ## Features
