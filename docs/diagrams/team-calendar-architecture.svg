@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" role="img" aria-labelledby="title desc">
+<title id="title">Team Calendar application architecture</title>
+<desc id="desc">Browser interfaces connect to a FastAPI application. The application uses SQLite for structured data and a persistent uploads directory for attachments. Administrator APIs are protected by a server-side token.</desc>
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#64748b"/></marker>
+  <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#2563eb"/></marker>
+  <style>
+    text{font-family:Inter,Arial,sans-serif;fill:#172033}
+    .muted{fill:#64748b}.small{font-size:17px}.label{font-size:16px;font-weight:700;letter-spacing:1.3px}.head{font-size:29px;font-weight:750}.sub{font-size:17px}
+    .card{fill:#fff;stroke:#dbe3ef;stroke-width:2}.soft{fill:#f1f5f9}.blue{fill:#eff6ff;stroke:#93c5fd;stroke-width:2}.green{fill:#ecfdf5;stroke:#86efac;stroke-width:2}.amber{fill:#fffbeb;stroke:#fcd34d;stroke-width:2}
+    .arrow{fill:none;stroke:#64748b;stroke-width:4;marker-end:url(#arrow)}.arrowb{fill:none;stroke:#2563eb;stroke-width:4;marker-end:url(#arrowBlue)}
+  </style>
+</defs>
+<rect width="1600" height="760" rx="28" fill="#f7f9fc"/>
+<text x="64" y="68" class="label" fill="#2563eb">TEAM CALENDAR</text>
+<text x="64" y="112" class="head">Application architecture</text>
+<text x="64" y="145" class="sub muted">FastAPI · SQLite · server-rendered HTML and browser-side JavaScript</text>
+
+<!-- Browser -->
+<rect x="60" y="190" width="340" height="420" rx="22" class="card"/>
+<rect x="60" y="190" width="340" height="66" rx="22" fill="#eaf1fb"/>
+<path d="M60 234 H400" stroke="#dbe3ef" stroke-width="2"/>
+<text x="88" y="232" font-size="22" font-weight="700">Browser interfaces</text>
+<rect x="88" y="285" width="284" height="82" rx="14" class="soft"/>
+<text x="112" y="319" font-size="20" font-weight="700">Calendar</text>
+<text x="112" y="347" class="small muted">Events · comments · attachments</text>
+<rect x="88" y="390" width="284" height="82" rx="14" class="blue"/>
+<text x="112" y="424" font-size="20" font-weight="700">Kanban board</text>
+<text x="112" y="452" class="small muted">Shared TODOs · drag and drop</text>
+<rect x="88" y="495" width="284" height="82" rx="14" class="amber"/>
+<text x="112" y="529" font-size="20" font-weight="700">Admin console</text>
+<text x="112" y="557" class="small muted">Read-only records · restore actions</text>
+
+<!-- Server -->
+<rect x="500" y="190" width="570" height="420" rx="22" class="card"/>
+<rect x="500" y="190" width="570" height="66" rx="22" fill="#eaf1fb"/>
+<path d="M500 234 H1070" stroke="#dbe3ef" stroke-width="2"/>
+<text x="530" y="232" font-size="22" font-weight="700">FastAPI application · app/main.py</text>
+<rect x="530" y="282" width="510" height="70" rx="14" class="soft"/>
+<text x="555" y="313" font-size="19" font-weight="700">Page routes</text>
+<text x="555" y="338" class="small muted">/  ·  /kanban  ·  /admin</text>
+<rect x="530" y="370" width="245" height="106" rx="14" class="blue"/>
+<text x="553" y="405" font-size="19" font-weight="700">Calendar / TODO APIs</text>
+<text x="553" y="434" class="small muted">User ID header</text>
+<text x="553" y="458" class="small muted">Validation · audit logging</text>
+<rect x="795" y="370" width="245" height="106" rx="14" class="amber"/>
+<text x="818" y="405" font-size="19" font-weight="700">Admin APIs</text>
+<text x="818" y="434" class="small muted">CALENDAR_ADMIN_TOKEN</text>
+<text x="818" y="458" class="small muted">Constant-time token check</text>
+<rect x="530" y="495" width="510" height="82" rx="14" class="soft"/>
+<text x="555" y="529" font-size="19" font-weight="700">Domain rules and persistence boundary</text>
+<text x="555" y="557" class="small muted">Input validation · soft delete / restore · activity history</text>
+
+<!-- Storage -->
+<rect x="1170" y="190" width="370" height="420" rx="22" class="card"/>
+<rect x="1170" y="190" width="370" height="66" rx="22" fill="#ecfdf5"/>
+<path d="M1170 234 H1540" stroke="#dbe3ef" stroke-width="2"/>
+<text x="1200" y="232" font-size="22" font-weight="700">Persistent storage</text>
+<rect x="1200" y="285" width="310" height="170" rx="14" class="green"/>
+<text x="1225" y="322" font-size="20" font-weight="700">SQLite · calendar.db</text>
+<text x="1225" y="358" class="small muted">Users · events · TODOs</text>
+<text x="1225" y="388" class="small muted">Comments · activity logs</text>
+<text x="1225" y="418" class="small muted">Attachment metadata</text>
+<rect x="1200" y="480" width="310" height="92" rx="14" class="soft"/>
+<text x="1225" y="516" font-size="20" font-weight="700">data/uploads/</text>
+<text x="1225" y="544" class="small muted">Uploaded file contents</text>
+
+<!-- connectors -->
+<path d="M400 326 H500" class="arrow"/>
+<path d="M400 431 H500" class="arrowb"/>
+<path d="M400 536 H500" class="arrow"/>
+<path d="M1070 405 H1170" class="arrow"/>
+<path d="M1070 530 H1120 V526 H1170" class="arrow"/>
+<text x="432" y="307" class="small muted">HTTP</text>
+<text x="1090" y="383" class="small muted">SQL</text>
+
+<!-- footer note -->
+<rect x="60" y="646" width="1480" height="70" rx="16" fill="#172033"/>
+<text x="88" y="676" font-size="17" font-weight="700" fill="#fff">Security boundary</text>
+<text x="285" y="676" font-size="16" fill="#dbeafe">CALENDAR_ADMIN_TOKEN is configured on the server; it is never embedded in browser code or committed to the repository.</text>
+</svg>
