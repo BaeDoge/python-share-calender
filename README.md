@@ -21,8 +21,6 @@ A lightweight internal web application for coordinating shared schedules, work i
 - Per-assignee board columns, edit dialogs, and paginated views for long columns
 - Completed-item history and soft-delete recovery
 
-![Team Calendar Kanban board](https://raw.githubusercontent.com/BaeDoge/backup/main/261217_images_and_trouble/share-calender/main.png)
-
 ### Administration and operations
 - Read-only browsing of users, events, TODOs, comments, attachments, and activity logs
 - Soft deletion and supported restore operations
