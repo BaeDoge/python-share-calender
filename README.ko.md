@@ -4,7 +4,7 @@
 
 팀 일정, 업무 항목, 공용 TODO를 한 곳에서 관리하는 경량 내부 웹 애플리케이션입니다. FastAPI 기반으로 캘린더, 드래그 앤 드롭 칸반 보드, 관리자 조회 화면을 제공합니다.
 
-![팀 캘린더 및 TODO 화면](https://raw.githubusercontent.com/BaeDoge/backup/main/261217_images_and_trouble/share-calender/main.png)
+![팀 캘린더 및 TODO 화면](docs/images/calendar-overview.png)
 
 ## 주요 기능
 
@@ -29,7 +29,7 @@
 - SQLite WAL 모드, 외래 키 제약, 기본 스키마 마이그레이션
 - 서버 환경변수 `CALENDAR_ADMIN_TOKEN`으로 보호되는 관리자 API
 
-![팀 캘린더 관리자 화면](https://raw.githubusercontent.com/BaeDoge/backup/main/261217_images_and_trouble/share-calender/admin.png)
+![팀 캘린더 관리자 화면](docs/images/admin-dashboard.png)
 
 ## 아키텍처
 
