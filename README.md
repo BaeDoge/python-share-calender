@@ -4,7 +4,7 @@
 
 A lightweight internal web application for coordinating shared schedules, work items, and team TODOs. It combines a calendar, a drag-and-drop Kanban board, and a token-protected administration view in one FastAPI application.
 
-![Team Calendar calendar and TODO dashboard](https://raw.githubusercontent.com/BaeDoge/backup/main/261217_images_and_trouble/share-calender/main.png)
+![Team Calendar calendar and TODO dashboard](docs/images/calendar-overview.png)
 
 ## Features
 
@@ -28,7 +28,7 @@ A lightweight internal web application for coordinating shared schedules, work i
 - SQLite WAL mode, foreign-key enforcement, and basic schema migrations
 - Administrator endpoints protected by a server-side `CALENDAR_ADMIN_TOKEN`
 
-![Team Calendar administration view](https://raw.githubusercontent.com/BaeDoge/backup/main/261217_images_and_trouble/share-calender/admin.png)
+![Team Calendar administration view](docs/images/admin-dashboard.png)
 
 ## Architecture
 
