@@ -6,6 +6,16 @@ A lightweight internal web application for coordinating shared schedules, work i
 
 ![Team Calendar calendar and TODO dashboard](docs/images/calendar-overview.png)
 
+<details>
+<summary>More application screenshots</summary>
+
+### Administration and database history
+A read-only administration screen for reviewing application records and activity history.
+
+![Team Calendar administration and database history](docs/images/admin-dashboard.png)
+
+</details>
+
 ## Features
 
 ### Calendar and collaboration
@@ -27,8 +37,6 @@ A lightweight internal web application for coordinating shared schedules, work i
 - Rotating application log files
 - SQLite WAL mode, foreign-key enforcement, and basic schema migrations
 - Administrator endpoints protected by a server-side `CALENDAR_ADMIN_TOKEN`
-
-![Team Calendar administration view](docs/images/admin-dashboard.png)
 
 ## Architecture
 
